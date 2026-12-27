@@ -5,8 +5,7 @@ export const SITE = {
   thesis: "GTM, partnerships, and revenue ops are one system — not three teams throwing docs over a wall.",
   subthesis: "Atlas takes a company into a new market segment end-to-end.",
   author: "Varun Kulkarni",
-  github: "https://github.com/varunk130/atlas",
-  liveUrl: "https://atlas-gtm.vercel.app",
+  github: "https://github.com/varunk130/ai-revops",
   company: "Northwind",
   vertical: "Consumer brands / DTC",
 };
